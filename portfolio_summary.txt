@@ -1,0 +1,5 @@
+STOCK PORTFOLIO SUMMARY
+AAPL | Price: 180 | Quantity: 2 | Investment: 360
+TSLA | Price: 250 | Quantity: 3 | Investment: 750
+
+Total Investment: Rs. 1110
